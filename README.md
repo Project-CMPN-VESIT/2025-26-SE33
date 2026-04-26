@@ -1,4 +1,4 @@
-# Dr Agarwal Eye Hospital Management System
+# Sassons Hospital Management System
 
 A comprehensive hospital management system built with React and Vite, featuring separate authentication flows for doctors and patients, appointment management, and a modern, professional UI.
 
